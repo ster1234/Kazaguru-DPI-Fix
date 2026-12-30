@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/THIRD_PARTY.md
+!/Make-DpiCopy.cmd
+!/Make-DpiCopy.ps1
+!/docs/
+/docs/*
+!/docs/TESTING.md
